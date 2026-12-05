@@ -1,6 +1,6 @@
 # Serigrafies Borrell
 
-> Taller de fabricació a Carrer d'Olesa de Bonesvalls, 3, Vilanova i la Geltrú. Serigrafies Borrell, amb atenció directa i telèfon de contacte.
+> Taller de fabricació a Carrer d'Olesa de Bonesvalls, 3, , Vilanova i la Geltrú. Serigrafies Borrell, amb atenció directa i telèfon de contacte.
 
 Taller de fabricació · Vilanova i la Geltrú.
 
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://serigrafiesborrell.vilanovailageltru.info/) — default
-- [Español](https://serigrafiesborrell.vilanovailageltru.info/es/)
-- [English](https://serigrafiesborrell.vilanovailageltru.info/en/)
+- [Català](https://serigrafies-borrell.vilanovailageltru.info/) — default
+- [Español](https://serigrafies-borrell.vilanovailageltru.info/es/)
+- [English](https://serigrafies-borrell.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://serigrafiesborrell.vilanovailageltru.info
-- Sitemap: https://serigrafiesborrell.vilanovailageltru.info/sitemap.xml
+- Home: https://serigrafies-borrell.vilanovailageltru.info
+- Sitemap: https://serigrafies-borrell.vilanovailageltru.info/sitemap.xml
